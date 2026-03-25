@@ -1,0 +1,11 @@
+{
+    "name": "yaroslam/zig-stubs",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Yaroslam",
+            "email": "yaroslam322@gmail.com"
+        }
+    ],
+    "require": {}
+}
